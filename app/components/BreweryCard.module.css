@@ -1,0 +1,72 @@
+.card {
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 20px;
+  background-color: white;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  border-color: #3b82f6;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.card.selected {
+  border-color: #3b82f6;
+  background-color: #eff6ff;
+  border-width: 3px;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.leftClickArea {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  flex: 1;
+}
+
+.leftClickArea:hover h3 {
+  color: #3b82f6;
+}
+
+.card h3 {
+  margin: 0 0 12px 0;
+  font-size: 18px;
+  color: #1f2937;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.meta {
+  font-size: 14px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+/* добавить отступ между детьми */
+.meta > * + * {
+  margin-top: 6px;
+}
+
+
+.address {
+  font-size: 13px;
+  color: #9ca3af;
+  margin: 8px 0 0 0;
+}
+
+.hint {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #e5e7eb;
+  font-size: 11px;
+  color: #9ca3af;
+  text-align: center;
+}
+
